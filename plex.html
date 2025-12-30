@@ -1,0 +1,1777 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Stream Movies & Find Shows On The Best Streaming Services plex.tv
+    </title>
+    <link rel="stylesheet" href="Plex.css" />
+  </head>
+  <body>
+    <div class="i1">
+      <img
+        src="https://img.freepik.com/premium-vector/pink-black-background-with-gradient-light-vector-file_810175-163.jpg?semt=ais_hybrid&w=740"
+        alt="bgimg"
+      />
+    </div>
+    <nav>
+      <img
+        class="logo"
+        src="https://static-00.iconduck.com/assets.00/plex-new-transparent-icon-1024x473-wjsamddx.png"
+        alt="logo"
+      />
+
+      <div class="search-container">
+        <svg
+          class="search-icon"
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="grey"
+        >
+          <path
+            d="M10 2a8 8 0 0 1 6.32 13.18l5.1 5.1-1.41 1.41-5.1-5.1A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 6 6 6 6 0 0 0-6-6z"
+          />
+        </svg>
+        <input
+          type="text"
+          class="search-input"
+          placeholder="Find Movies & TV"
+        />
+      </div>
+
+      <div class="popup-overlay"></div>
+      <div class="popup-box1">
+        <h1>Account Sign in</h1>
+        <img
+          class="closeicon1"
+          src="https://img.icons8.com/?size=100&id=3062&format=png&color=FAB005"
+          alt="close"
+        />
+        <button class="google1">
+          <img
+            src="https://img.icons8.com/?size=100&id=17949&format=png&color=000000"
+            alt="google"
+          />Continue with Google
+        </button>
+        <button class="apple1">
+          <img
+            src="https://img.icons8.com/?size=100&id=95294&format=png&color=FFFFFF"
+            alt="apple"
+          />Continue with Apple
+        </button>
+        <p class="p11">
+          By signing up or continuing to use Plex you confirm that you've read
+        </p>
+        <p class="p21">
+          and accept the
+          <a
+            href="https://www.plex.tv/about/privacy-legal/plex-terms-of-service/"
+            >Terms of Service</a
+          >
+          and
+          <a href="https://www.plex.tv/about/privacy-legal/">Privacy Policy</a>
+        </p>
+        <input
+          type="text"
+          name="email"
+          id="email1"
+          placeholder="Email or Username"
+        />
+        <input
+          type="text"
+          name="password"
+          id="password1"
+          placeholder="Password"
+        />
+        <p
+          id="error-msg1"
+          style="
+            color: rgb(11, 11, 11);
+            font-size: 14px;
+            margin-top: 10px;
+            margin-left: 80px;
+          "
+        ></p>
+        <p class="forgot">Forgot?</p>
+        <button class="update1">Sign in</button>
+        <p class="p31">
+          Need an account? Press the Google or Apple buttons above, or
+        </p>
+        <p class="p4">sign up with email</p>
+      </div>
+      <div class="popup-overlay"></div>
+      <div class="popup-box2">
+        <h1>Create your free account</h1>
+        <p class="p0">No credit card required.</p>
+        <img
+          class="closeicon2"
+          src="https://img.icons8.com/?size=100&id=3062&format=png&color=FAB005"
+          alt="close"
+        />
+        <button class="google2">
+          <img
+            src="https://img.icons8.com/?size=100&id=17949&format=png&color=000000"
+            alt="google"
+          />Continue with Google
+        </button>
+        <button class="apple2">
+          <img
+            src="https://img.icons8.com/?size=100&id=95294&format=png&color=FFFFFF"
+            alt="apple"
+          />Continue with Apple
+        </button>
+        <p class="p12">
+          By signing up or continuing to use Plex you confirm that you've read
+        </p>
+        <p class="p22">
+          and accept the
+          <a
+            href="https://www.plex.tv/about/privacy-legal/plex-terms-of-service/"
+            >Terms of Service</a
+          >
+          and
+          <a href="https://www.plex.tv/about/privacy-legal/">Privacy Policy</a>
+        </p>
+        <input
+          type="text"
+          name="email2"
+          id="email2"
+          placeholder="Email address"
+        />
+        <input
+          type="text"
+          name="password2"
+          id="password2"
+          placeholder="Create password"
+        />
+        <p
+          id="error-msg2"
+          style="
+            color: rgb(11, 11, 11);
+            font-size: 14px;
+            margin-top: 10px;
+            margin-left: 80px;
+          "
+        ></p>
+        <button class="update2">Create an Account</button>
+        <p class="p32">Already have an account? <a class="p32a">Sign in</a></p>
+      </div>
+      <table class="table1">
+        <tr>
+          <td>
+            <div class="b1">
+              <button>Free Movies & TV</button>
+              <div class="popupbelow1">
+                <table class="table2">
+                  <tr>
+                    <td style="color: orange">Explore</td>
+                    <td style="color: orange">Categories</td>
+                  </tr>
+                  <tr>
+                    <td><button>Featured</button></td>
+                    <td><button>Action</button></td>
+                    <td><button>Animation</button></td>
+                  </tr>
+                  <tr>
+                    <td><button>Movies & TV Shows</button></td>
+                    <td><button>Comedy</button></td>
+                    <td><button>Crime</button></td>
+                  </tr>
+                  <tr>
+                    <td><button>Live TV Channels</button></td>
+                    <td><button>Descriptive Audio</button></td>
+                    <td><button>Documentary</button></td>
+                  </tr>
+                  <tr>
+                    <td><button>Most Popular</button></td>
+                    <td><button>Drama</button></td>
+                    <td><button>En Espanol</button></td>
+                  </tr>
+                  <tr>
+                    <td><button>Leaving Soon</button></td>
+                    <td><button>Horror</button></td>
+                    <td><button>Music</button></td>
+                  </tr>
+                  <tr>
+                    <td></td>
+                    <td><button>Romance</button></td>
+                    <td><button>Sci-Fi</button></td>
+                  </tr>
+                  <tr>
+                    <td></td>
+                    <td><button>Thriller</button></td>
+                    <td><button>Western</button></td>
+                  </tr>
+                </table>
+              </div>
+            </div>
+          </td>
+          <td>
+            <div class="b2">
+              <button>Live TV</button>
+              <div class="popupbelow2">
+                <table class="table2">
+                  <tr>
+                    <td style="color: orange">Explore</td>
+                    <td style="color: orange">Categories</td>
+                  </tr>
+                  <tr>
+                    <td><button>Browse Channels</button></td>
+                    <td><button>Hit TV</button></td>
+                    <td><button>Drama TV</button></td>
+                  </tr>
+                  <tr>
+                    <td style="color: orange">Featured Channels</td>
+                    <td><button>True Crime</button></td>
+                    <td><button>Reality</button></td>
+                  </tr>
+                  <tr>
+                    <td><button>FIFA+</button></td>
+                    <td><button>News</button></td>
+                    <td><button>Sports</button></td>
+                  </tr>
+                  <tr>
+                    <td><button>Shemaroo Bollywood</button></td>
+                    <td><button>Comedy</button></td>
+                    <td><button>History & Science</button></td>
+                  </tr>
+                  <tr>
+                    <td><button>The Martha Stewart Channel</button></td>
+                    <td><button>Movies</button></td>
+                    <td><button>Food & Home</button></td>
+                  </tr>
+                  <tr>
+                    <td></td>
+                    <td><button>Lifestyle</button></td>
+                    <td><button>Nature & Travel</button></td>
+                  </tr>
+                  <tr>
+                    <td></td>
+                    <td><button>Daytime TV</button></td>
+                    <td><button>Game Shows</button></td>
+                  </tr>
+                  <tr>
+                    <td></td>
+                    <td><button>Sci-Fi & Action</button></td>
+                    <td><button>Kids & Family</button></td>
+                  </tr>
+                </table>
+              </div>
+            </div>
+          </td>
+          <td>
+            <div class="b3">
+              <button>Features</button>
+              <div class="popupbelow3">
+                <table class="table2">
+                  <tr>
+                    <td style="color: orange">Plex for All</td>
+                    <td style="color: orange">Plex for Pros</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <button>
+                        <p>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="https://img.icons8.com/?size=100&id=SUrGyh8wSl1F&format=png&color=FAB005"
+                          />600+ Free Live TV Channels
+                        </p>
+                        <p style="color: rgb(128, 128, 128)">
+                          Tune in anytime, on any device.
+                        </p>
+                      </button>
+                    </td>
+                    <td>
+                      <button>
+                        <p>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="https://img.icons8.com/?size=100&id=95875&format=png&color=FAB005"
+                          />Add Your Personal Media
+                        </p>
+                        <p style="color: rgb(128, 128, 128)">
+                          Organize & stream your own collection.
+                        </p>
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <button>
+                        <p>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="https://img.icons8.com/?size=100&id=2987&format=png&color=FAB005"
+                          />Free Movies & Shows
+                        </p>
+                        <p style="color: rgb(128, 128, 128)">
+                          Stream 50,000+ titles on demand.
+                        </p>
+                      </button>
+                    </td>
+                    <td>
+                      <button>
+                        <p>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="https://img.icons8.com/?size=100&id=7rBT6EnGLrx9&format=png&color=FAB005"
+                          />Choose a Plan
+                        </p>
+                        <p style="color: rgb(128, 128, 128)">
+                          Upgrade to stream your personal media remotely & more.
+                        </p>
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <button>
+                        <p>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="https://img.icons8.com/?size=100&id=88004&format=png&color=FAB005"
+                          />Experience Discover on Plex
+                        </p>
+                        <p style="color: rgb(128, 128, 128)">
+                          Find a movie. Find a show. Find your friends.
+                        </p>
+                      </button>
+                    </td>
+                    <td>
+                      <button>
+                        <p>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="https://img.icons8.com/?size=100&id=956&format=png&color=FAB005"
+                          />Plexamp
+                        </p>
+                        <p style="color: rgb(128, 128, 128)">
+                          Experience the app made for audiophiles.
+                        </p>
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <button>
+                        <p>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="https://img.icons8.com/?size=100&id=37OsDXI01Nga&format=png&color=FAB005"
+                          />Stream on Almost Any Device
+                        </p>
+                        <p style="color: rgb(128, 128, 128)">
+                          Download our free app to start.
+                        </p>
+                      </button>
+                    </td>
+                    <td>
+                      <button>
+                        <p>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="https://img.icons8.com/?size=100&id=20201&format=png&color=FAB005"
+                          />Ultimate DVR (Plex Pass Exclusive)
+                        </p>
+                        <p style="color: rgb(128, 128, 128)">
+                          Watch & record broadcast TV.
+                        </p>
+                      </button>
+                    </td>
+                  </tr>
+                </table>
+              </div>
+            </div>
+          </td>
+          <td>
+            <div class="b4">
+              <button>Download</button>
+              <div class="popupbelow4">
+                <table class="table2">
+                  <tr>
+                    <td style="color: orange">Get the App</td>
+                    <td style="color: orange">Plex Pro Downloads</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <button>
+                        <p>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="https://img.icons8.com/?size=100&id=SUrGyh8wSl1F&format=png&color=FAB005"
+                          />
+                          For TVs
+                        </p>
+                        <p style="color: rgb(128, 128, 128)">
+                          Roku, Fire TV, Samsung & more
+                        </p>
+                      </button>
+                    </td>
+                    <td>
+                      <button>
+                        <p>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="https://img.icons8.com/?size=100&id=95875&format=png&color=FAB005"
+                          />
+                          Plex Media Server
+                        </p>
+                        <p style="color: rgb(128, 128, 128)">
+                          Create, organize, and store your collections.
+                        </p>
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <button>
+                        <p>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="https://img.icons8.com/?size=100&id=2987&format=png&color=FAB005"
+                          />For Mobile
+                        </p>
+                        <p style="color: rgb(128, 128, 128)">iOS & Android</p>
+                      </button>
+                    </td>
+                    <td>
+                      <button>
+                        <p>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="https://img.icons8.com/?size=100&id=7rBT6EnGLrx9&format=png&color=FAB005"
+                          />Plexamp
+                        </p>
+                        <p style="color: rgb(128, 128, 128)">
+                          Experience the app made for audiophiles.
+                        </p>
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <button>
+                        <p>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="https://img.icons8.com/?size=100&id=88004&format=png&color=FAB005"
+                          />
+                          For Consoles
+                        </p>
+                        <p style="color: rgb(128, 128, 128)">
+                          PlayStation & Xbox
+                        </p>
+                      </button>
+                    </td>
+                    <td>
+                      <button>
+                        <p>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="https://img.icons8.com/?size=100&id=956&format=png&color=FAB005"
+                          />Plex Photos
+                        </p>
+                        <p style="color: rgb(128, 128, 128)">
+                          All your photo collections. One easy app.
+                        </p>
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <button>
+                        <p>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="https://img.icons8.com/?size=100&id=37OsDXI01Nga&format=png&color=FAB005"
+                          />
+                          For Desktop
+                        </p>
+                        <p style="color: rgb(128, 128, 128)">
+                          Mac, Windows & Web
+                        </p>
+                      </button>
+                    </td>
+                    <td>
+                      <button>
+                        <p>
+                          <img
+                            style="width: 20px; height: 20px"
+                            src="https://img.icons8.com/?size=100&id=20201&format=png&color=FAB005"
+                          />Plex Dash (Plex Pass Exclusive)
+                        </p>
+                        <p style="color: rgb(128, 128, 128)">
+                          A custom app for remote server monitoring.
+                        </p>
+                      </button>
+                    </td>
+                  </tr>
+                </table>
+              </div>
+            </div>
+          </td>
+          <td><span>|</span></td>
+        </tr>
+      </table>
+      <div class="sign">
+        <button class="signin">Sign In</button
+        ><button class="signup">Sign Up Free</button>
+      </div>
+    </nav>
+    <center>
+      <div class="t1">
+        <h1 id="h11">Meet your TV concierge.</h1>
+        <h3 id="h12">
+          Need something to watch? We’re on it. Plex combines free movies & TV
+          with
+        </h3>
+        <h3 id="h13">
+          the best free streaming services, so there’s always more to discover.
+        </h3>
+        <a
+          href="https://watch.plex.tv/live-tv?_gl=1*9y120t*_gcl_au*MTM4NjAzODU1Ni4xNzQ3OTI2NjQ1*_ga*MTUzMDQxODY4LjE3NDc5MjY2NDY.*_ga_G6FQWNSENB*czE3NTAwMDMwODkkbzU0JGcxJHQxNzUwMDAzMTI3JGoyMiRsMCRoMA.."
+          ><button class="start">Start Streaming</button></a
+        >
+      </div>
+    </center>
+    <div class="menu">
+      <button class="active" data-index="0">Discover</button>
+      <button data-index="1">Movies & Shows</button>
+      <button data-index="2">Live TV</button>
+      <button data-index="3">Your Media</button>
+      <button data-index="4">Your Music</button>
+    </div>
+    <div class="image-container" aria-label="Image slider">
+      <div class="slider" id="slider">
+        <div
+          class="slide"
+          style="
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUHwp86eLIhT4UNYx9WHfEFtCL_6lzoI847uqkN6fk6F2HRkOzo-kgEbErAqx8C_Se78A&usqp=CAU');
+          "
+        >
+          <img
+            id="s0i0"
+            src="https://www.plex.tv/wp-content/uploads/2025/02/hero-home-discover-02-21-1024x833.png"
+            alt=""
+          />
+          <div class="offer0">
+            <h1>What will we Discover</h1>
+            <h1>Together?</h1>
+            <p>
+              Finding what to watch next is better when you do it together.
+              Search for and add friends, shows, comment, and more using
+              Discover on Plex.
+            </p>
+            <a
+              href="https://www.plex.tv/discover/?utm_internal=disco_lander"
+              target="_blank"
+              ><button>Learn More</button></a
+            >
+          </div>
+        </div>
+        <div
+          class="slide"
+          style="
+            background-image: url('https://img.freepik.com/free-vector/dark-blue-gradient-background_78370-2078.jpg?semt=ais_items_boosted&w=740');
+          "
+        >
+          <div class="offer1">
+            <h1>What we're watching now.</h1>
+            <p>
+              This is just a peek. Choose from thousands of free ad-supported
+              titles from our on-demand library.
+            </p>
+            <a
+              href="https://watch.plex.tv/on-demand?_gl=1*13fj06h*_gcl_au*MTM4NjAzODU1Ni4xNzQ3OTI2NjQ1*_ga*MTUzMDQxODY4LjE3NDc5MjY2NDY.*_ga_G6FQWNSENB*czE3NTAwMDMwODkkbzU0JGcxJHQxNzUwMDAzMjY0JGoxMiRsMCRoMA.."
+              target="_blank"
+              ><button>See What's On</button></a
+            >
+            <table class="movies1">
+              <tr>
+                <td>
+                  <div class="movie1">
+                    <img
+                      class="vijay1"
+                      src="https://m.media-amazon.com/images/M/MV5BNjk2NGQwNmYtMDViZS00NjE5LWI4MzMtZWJjZmIwNmI5ODk2XkEyXkFqcGc@._V1_.jpg"
+                      id="poster1"
+                    />
+                  </div>
+                </td>
+                <td>
+                  <div class="movie1">
+                    <img
+                      class="vijay1"
+                      src="https://preview.redd.it/first-look-posters-of-vijay-movies-since-2012-v0-mwi2kysv7i7b1.jpg?width=640&crop=smart&auto=webp&s=87cc3867a29f26e4d8749fe9aa39d866a57ed765"
+                      id="poster1"
+                    />
+                  </div>
+                </td>
+                <td>
+                  <div class="movie1">
+                    <img
+                      class="vijay1"
+                      src="https://i.pinimg.com/736x/0c/a3/fd/0ca3fd27cd657a3cf9b8f48e2907f947.jpg"
+                      id="poster1"
+                    />
+                  </div>
+                </td>
+                <td>
+                  <div class="movie1">
+                    <img
+                      class="vijay1"
+                      src="https://i.redd.it/first-look-posters-of-vijay-movies-since-2012-v0-uyr29juv7i7b1.jpg?width=1200&format=pjpg&auto=webp&s=b76ba4376a3179bcd65afcf933d7f7efea20f23d"
+                      id="poster1"
+                    />
+                  </div>
+                </td>
+                <td>
+                  <div class="movie1">
+                    <img
+                      class="vijay1"
+                      src="https://qqcdnpictest.mxplay.com/pic/d6dded1f2c40e14a09c433784ab885bc/en/2x3/312x468/b4532ae7cdafb377d50d1833abeab44a_1280x1920.webp"
+                      id="poster1"
+                    />
+                  </div>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div
+          class="slide"
+          style="
+            background-image: url('https://images.unsplash.com/photo-1557683316-973673baf926?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3');
+          "
+        >
+          <div class="offer2">
+            <h1>We like our TV free.</h1>
+            <p>
+              With over 600 channels (and counting) available in the US and
+              hundreds available worldwide, your inner couch ptato will rejoice.
+            </p>
+            <a
+              href="https://watch.plex.tv/live-tv?_gl=1*sr7sc3*_gcl_au*MTM4NjAzODU1Ni4xNzQ3OTI2NjQ1*_ga*MTUzMDQxODY4LjE3NDc5MjY2NDY.*_ga_G6FQWNSENB*czE3NTAwMDMwODkkbzU0JGcxJHQxNzUwMDAzMzExJGozNCRsMCRoMA.."
+              target="_blank"
+              ><button>See What's On Now</button></a
+            >
+            <table class="movies2">
+              <tr>
+                <td>
+                  <div class="movie2">
+                    <img
+                      class="vijay2"
+                      src="https://images.plex.tv/photo?size=medium-240&scale=2&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F6687075f-2b8f-4068-89ee-35a9ee8735f6%2FFIFA__HORIZONTAL.jpg"
+                      id="poster2"
+                    />
+                  </div>
+                </td>
+                <td>
+                  <div class="movie2">
+                    <img
+                      class="vijay2"
+                      src="https://images.plex.tv/photo?size=medium-240&scale=2&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fca3db3e1-dfee-420a-bce3-1d0470624fe6%2FShemaroo_bollywood_1920X1080.jpg"
+                      id="poster2"
+                    />
+                  </div>
+                </td>
+                <td>
+                  <div class="movie2">
+                    <img
+                      class="vijay2"
+                      src="https://images.plex.tv/photo?size=medium-240&scale=2&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fe60ab35f-dd7d-4a1e-8843-be007e497363%2FMSChannel_Artwork_Horizontal_-_Kimberly_DumerRDX.jpg"
+                      id="poster2"
+                    />
+                  </div>
+                </td>
+                <td>
+                  <div class="movie2">
+                    <img
+                      class="vijay2"
+                      src="https://images.plex.tv/photo?size=medium-240&scale=2&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F6f847490-8a69-42db-8e89-3e0cc53f4168%2FHORIZONtalMI_O_-_Simona_Campobasso.jpg"
+                      id="poster2"
+                    />
+                  </div>
+                </td>
+                <td>
+                  <div class="movie2">
+                    <img
+                      class="vijay2"
+                      src="https://images.plex.tv/photo?size=medium-240&scale=2&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fd8dd29ce-8968-4a90-a21c-37af62c48e54%2F5_Tennis_Plus__Horizontal_Default_Art__3840x2160px_v4.jpg"
+                      id="poster2"
+                    />
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="movie2">
+                    <img
+                      class="vijay2"
+                      src="https://images.plex.tv/photo?size=medium-240&scale=2&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F05831905-cf5b-4ffd-937b-f4049024b7b3%2F1920x1080_ZNation.jpg"
+                      id="poster2"
+                    />
+                  </div>
+                </td>
+                <td>
+                  <div class="movie2">
+                    <img
+                      class="vijay2"
+                      src="https://images.plex.tv/photo?size=medium-240&scale=2&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F49ecbf6a-bcfc-46af-a177-820a20501dd9%2FCricket_Gold_Logo_16-9__2__-_Beej_Gefsky.jpg"
+                      id="poster2"
+                    />
+                  </div>
+                </td>
+                <td>
+                  <div class="movie2">
+                    <img
+                      class="vijay2"
+                      src="https://images.plex.tv/photo?size=medium-240&scale=2&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Ffd00c575-ddd0-4d52-802d-c5239093e6d6%2F1920X1080_JPGrdx.jpg"
+                      id="poster2"
+                    />
+                  </div>
+                </td>
+                <td>
+                  <div class="movie2">
+                    <img
+                      class="vijay2"
+                      src="https://images.plex.tv/photo?size=medium-240&scale=2&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F9d248b26-b171-42e4-bc02-c757b8f0173b%2FJames_Roebuck_-_COPS_PLEX_ABOUT_IMAGE_08.jpg"
+                      id="poster2"
+                    />
+                  </div>
+                </td>
+                <td>
+                  <div class="movie2">
+                    <img
+                      class="vijay2"
+                      src="https://images.plex.tv/photo?size=medium-240&scale=2&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fb4e6b5d3-c22a-48e5-b954-f7edb964571a%2Fbloomberg_hor.jpg"
+                      id="poster2"
+                    />
+                  </div>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div
+          class="slide"
+          style="
+            background-image: url('https://media.istockphoto.com/id/685828026/photo/abstract-background.jpg?s=612x612&w=0&k=20&c=VNLwTySl9DI-n5HWmbvLxdEQG9raMdLZJ9wFDH61OLA=');
+          "
+        >
+          <div class="offer3">
+            <h1>Bring your media to the</h1>
+            <h1>pro side.</h1>
+            <p>
+              There's a lot of options out there for storing your media. But if
+              you're looking to organize, stream, and share it in the most
+              beautiful way possible, Plex is your app.
+            </p>
+            <a href="https://www.plex.tv/register/" target="_blank"
+              ><button>Get Plex Media Server</button></a
+            >
+          </div>
+          <img
+            id="s3i1"
+            src="https://www.plex.tv/wp-content/uploads/2025/02/hero-home-my-media-02-21-1024x848.png"
+            alt=""
+          />
+        </div>
+        <div
+          class="slide"
+          style="
+            background-image: url('https://t4.ftcdn.net/jpg/02/66/35/63/360_F_266356338_5sHTI2256ndaVN4Nkrd90Kx87gJ8EV3A.jpg');
+          "
+        >
+          <div class="offer4">
+            <h1>Rediscover your music.</h1>
+            <p>
+              Imagine loving music so much that you pour your heart, soul, and
+              engineering know-how into creating a completely custom music
+              player for music lovers just like you. Well, that's exactly what
+              we did.
+            </p>
+            <a href="https://www.plex.tv/plexamp/" target="_blank"
+              ><button>Discover Plexamp</button></a
+            >
+          </div>
+          <img
+            id="s4i1"
+            src="https://www.plex.tv/wp-content/uploads/2023/04/plexamp-screens-1024x952.png"
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+    <div class="review">
+      <table>
+        <tr>
+          <td>
+            <img
+              src="https://img.icons8.com/?size=100&id=37628&format=png&color=FFFFFF"
+              alt=""
+            />
+            <h1>Play Store</h1>
+          </td>
+          <td>
+            <img
+              src="https://img.icons8.com/?size=100&id=95294&format=png&color=FFFFFF"
+              alt=""
+            />
+            <h1>App Store</h1>
+          </td>
+          <td>
+            <h1>App Store</h1>
+          </td>
+          <td><h1>Download Now</h1></td>
+        </tr>
+        <tr>
+          <td id="ratings">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Star_rating_4.5_of_5.png"
+              alt=""
+            />
+          </td>
+          <td id="ratings">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Star_rating_4.5_of_5.png"
+              alt=""
+            />
+          </td>
+          <td id="ratings">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Star_rating_4_of_5.png"
+              alt=""
+            />
+          </td>
+          <td id="googleplaystore">
+            <a
+              target="_blank"
+              href="https://play.google.com/store/apps/details?id=com.plexapp.android&hl=en_IN&pli=1"
+              ><img
+                src="https://www.plex.tv/wp-content/themes/plex/assets/img/downloads/badge-google-play.png"
+                alt=""
+            /></a>
+          </td>
+        </tr>
+        <tr id="ratingsvalue">
+          <td>
+            <h1>4.4/5</h1>
+            <h2>329,603 ratings</h2>
+          </td>
+          <td>
+            <h1>4.7/5</h1>
+            <h2>105,183 ratings</h2>
+          </td>
+          <td>
+            <h1>4/5</h1>
+            <h2>143,174 ratings</h2>
+          </td>
+          <td>
+            <a
+              target="_blank"
+              href="https://apps.apple.com/us/app/plex-watch-live-tv-and-movies/id383457673?mt=8"
+              ><img
+                src="https://www.plex.tv/wp-content/themes/plex/assets/img/downloads/badge-app-store.png"
+            /></a>
+          </td>
+        </tr>
+      </table>
+    </div>
+    <div class="screen">
+      <img
+        src="https://mrwallpaper.com/images/thumbnail/plain-black-colour-58t2wzat7skmp8mk.jpg"
+        alt=""
+      />
+    </div>
+    <div class="bottom">
+      <div id="animatedBox1" class="slide-up-box1">
+        <h1>Save</h1>
+        <h2>One list to rule them all.</h2>
+        <p id="slideup1-p1">
+          With a free Plex account you can keep a single, unified Watchlist for
+          any movie or TV show you hear about, on any service—even theater
+          releases! You can finally stop hopping between watchlists on Max,
+          Amazon Prime, Paramount+, and all your other streaming services, and
+          add it all on Plex instead.
+        </p>
+        <button id="slidebutton">Create Your Free Account</button>
+        <div id="phone">
+          <img
+            src="https://www.plex.tv/wp-content/uploads/2025/02/hero-homepage-watchlist-02_21.png"
+            alt="bg"
+          />
+          <img
+            id="watchlist"
+            src="https://www.plex.tv/wp-content/uploads/2023/05/watchlist_button_bookmark.png"
+            alt="watchlist"
+          />
+          <img
+            id="netflix"
+            src="https://www.plex.tv/wp-content/uploads/2023/03/watch-these-location.png"
+            alt=""
+          />
+        </div>
+
+        <p id="slideup-p2">Praise for the Plex Watchlist</p>
+        <div id="quote">
+          <h1 id="quote1">“</h1>
+          <h1 id="quote2">
+            It essentially makes the app the center of your streaming universe,
+            and in an increasingly convoluted digital media
+          </h1>
+          <h1 id="quote3">landscape, that’s a useful function indeed.</h1>
+          <h1 id="quote4">”</h1>
+          <p id="slideup-p3">- The New York Times</p>
+          <a
+            href="https://www.nytimes.com/2024/08/28/movies/plex-streaming-service.html"
+            >Read the Article</a
+          >
+        </div>
+      </div>
+    </div>
+    <div class="bottom">
+      <div id="animatedBox2" class="slide-up-box2">
+        <h1>Watch</h1>
+        <h2>It’s a great day to Discover.</h2>
+        <p id="slideup2-p1">
+          Select from the best streaming services (like
+          <a
+            style="color: rgb(229, 180, 43); text-decoration: none"
+            href="https://www.plex.tv/what-to-watch/hulu/"
+            >Hulu</a
+          >,<a
+            style="color: rgb(229, 180, 43); text-decoration: none"
+            href="https://www.plex.tv/what-to-watch/netflix/"
+          >
+            Netflix</a
+          >, Max, and Disney+) to discover more, search faster, and get curated
+          recommendations—all without ever leaving Plex.
+        </p>
+        <img
+          id="bluei1"
+          src="https://www.plex.tv/wp-content/uploads/2025/02/home-sonic-apple-tv-02-21.png"
+          alt=""
+        />
+        <img
+          id="bluei2"
+          src="https://www.plex.tv/wp-content/uploads/2025/02/home-select-services-02-21.png"
+          alt=""
+        />
+        <img
+          id="bluei3"
+          src="https://www.plex.tv/wp-content/uploads/2025/02/home-sonic-3-tile-02-21.png"
+          alt=""
+        />
+      </div>
+    </div>
+    <div class="bottom">
+      <div id="animatedBox3" class="slide-up-box3">
+        <h1 id="explore">Explore</h1>
+        <h2>Find your friends on Plex.</h2>
+        <p id="slideup3-p1">
+          What if you could find what to watch next based on ratings and
+          activity from people you know in real life? With Discover Together,
+          you can. Now you can search for and add friends, share, comment, and
+          more.
+        </p>
+        <a target="_blank" href="https://www.plex.tv/discover/"
+          ><button id="slidebutton">Learn More</button>
+        </a>
+      </div>
+    </div>
+    <div class="bottom">
+      <img id="scrollimg" src="scrollimg.png" alt="" />
+    </div>
+    <div class="bottom"></div>
+    <div
+      class="bottom"
+      style="
+        width: 100%;
+        height: 98.5vh;
+        margin-top: 21%;
+        background-color: #0096ff;
+      "
+    >
+      <h1
+        style="
+          color: rgba(0, 0, 45, 0.7);
+          position: absolute;
+          margin-top: 11%;
+          font-family: 'Poppins', sans-serif;
+          font-size: 50px;
+          width: 35%;
+          margin-left: 13%;
+        "
+      >
+        You bring your media, we’ll do the rest.
+      </h1>
+      <p
+        style="
+          position: absolute;
+          font-family: 'Poppins', sans-serif;
+          width: 510px;
+          color: black;
+          margin-left: 13%;
+          margin-top: 27%;
+          font-weight: 300;
+        "
+      >
+        We love personal media too! Use Plex to organize, beautify, and stream
+        your personal collection of movies, TV shows, music, and photos
+        anywhere, on all your devices.
+      </p>
+      <a href="https://www.plex.tv/your-media/"
+        ><button id="learnmore">Learn More</button></a
+      >
+      <img
+        src="blueimg.png"
+        style="margin-left: 61.8%; margin-top: 5%; width: 580px"
+        alt=""
+      />
+    </div>
+    <div class="bottom">
+      <img
+        style="
+          position: absolute;
+          margin-left: 13%;
+          width: 37%;
+          height: 70%;
+          margin-top: 5%;
+        "
+        src="https://www.plex.tv/wp-content/uploads/2023/03/discover-credits.png"
+        alt=""
+      />
+      <h1
+        style="
+          position: absolute;
+          color: rgb(242, 186, 0);
+          margin-left: 56%;
+          margin-top: 9.5%;
+          font-family: 'Poppins', sans-serif;
+          font-size: 53px;
+          width: 30%;
+        "
+      >
+        And that’s just (film) facts.
+      </h1>
+      <p
+        style="
+          position: absolute;
+          color: white;
+          margin-left: 56%;
+          margin-top: 21.5%;
+          font-family: 'Poppins', sans-serif;
+          font-weight: 300;
+          width: 535px;
+        "
+      >
+        See what films and shows your favorite actors are in (and add them to
+        your Watchlist) without ever leaving Plex! With Discover Credits, it’s
+        all united into a single page, including which of their titles are
+        available in your personal media libraries, on demand, or elsewhere via
+        Discover.
+      </p>
+      <a
+        href="https://watch.plex.tv/person/nicolas-cage?_gl=1*1sagt1r*_gcl_au*MTM4NjAzODU1Ni4xNzQ3OTI2NjQ1*_ga*MTUzMDQxODY4LjE3NDc5MjY2NDY.*_ga_G6FQWNSENB*czE3NDkxMzUxNTckbzQyJGcxJHQxNzQ5MTM1MTU4JGo1OSRsMCRoMA.."
+        ><button
+          id="button"
+          style="
+            position: absolute;
+            margin-top: 30%;
+            margin-left: 56%;
+            color: black;
+            background-color: rgb(242, 186, 0);
+            border: none;
+            outline: none;
+            padding: 13px;
+            width: 195px;
+            border-radius: 30px;
+            font-size: medium;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            transition: transform 0.3s ease;
+          "
+        >
+          Search the Stars
+        </button></a
+      >
+    </div>
+    <div style="background-color: black; width: 100%; height: 83vh">
+      <div class="image-container" aria-label="Image slider">
+        <div>
+          <h1
+            style="
+              position: absolute;
+              margin-top: 70px;
+              font-family: 'Poppins', sans-serif;
+              font-size: 123px;
+              color: white;
+              margin-left: 23%;
+            "
+          >
+            Streaming
+          </h1>
+          <h1
+            style="
+              position: absolute;
+              margin-top: 180px;
+              font-family: 'Poppins', sans-serif;
+              font-size: 123px;
+              color: rgb(242, 186, 0);
+              margin-left: 18%;
+            "
+          >
+            Is Believing>
+          </h1>
+          <button
+            id="getfree"
+            style="
+              background-color: rgb(242, 186, 0);
+              position: absolute;
+              border: none;
+              outline: none;
+              padding: 15px;
+              width: 200px;
+              border-radius: 25px;
+              font-size: larger;
+              font-weight: 600;
+              margin-top: 375px;
+              transition: transform 0.3s ease;
+              margin-left: 41.5%;
+              box-shadow: 13px 15px 8px rgba(0, 0, 0, 0.2);
+            "
+          >
+            Get Plex Free</button
+          ><img
+            style="
+              width: 95%;
+              height: 500px;
+              border-radius: 15px;
+              margin-left: 2.5%;
+              margin-top: 25px;
+            "
+            src="https://motionarray.imgix.net/2149768-n1xBsSaxSV-high_0010.jpg?w=660&q=60&fit=max&auto=format"
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+    <div
+      style="background-color: rgba(0, 0, 0, 0.8); width: 100%; height: 130vh"
+    >
+      <h1
+        style="
+          position: absolute;
+          margin-top: 100px;
+          font-size: 35px;
+          color: white;
+          font-family: 'Poppins', sans-serif;
+          margin-left: 26%;
+        "
+      >
+        Question or two? Here’s an answer or two.
+      </h1>
+      <div class="accordion">
+        <div class="accordion-item">
+          <button class="accordion-button">What is Plex?</button>
+          <div class="accordion-content">
+            <p>
+              A one-stop destination to stream movies, TV shows, and music, Plex
+              is the most comprehensive entertainment platform available today.
+              Available on almost any device, Plex is the first-and-only
+              streaming platform to offer free ad-supported movies, shows, and
+              live TV together with the ability to easily search—and add to your
+              Watchlist—any title ever made, no matter which streaming service
+              it lives on. Using the platform as their entertainment concierge,
+              17 million (and growing!) monthly active users count on Plex for
+              new discoveries and recommendations from all their favorite
+              streaming apps, personal media libraries, and beyond.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-button">Is Plex really free?</button>
+          <div class="accordion-content">
+            <p>
+              Plex is a free streaming app for everyone, no credit cards or
+              subscription costs or hidden fees. To keep our service free we
+              include ads which monetize all of the content that our partners,
+              such as Lionsgate, AMC, and A24, provide to us.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-button">Where is Plex available?</button>
+          <div class="accordion-content">
+            <p>
+              Plex is available in almost every country in the world. No other
+              free streaming service delivers more content to and from more
+              countries worldwide.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-button">Where can I watch Plex?</button>
+          <div class="accordion-content">
+            <p>
+              Watch Plex instantly online from your personal computer or on any
+              internet-connected device that offers the Plex app. That includes
+              streaming media players (Amazon Fire TV, Android TV, Apple TV,
+              Chromecast, Roku, etc.), smart TVs (LG, Hisense, Samsung, VIZIO,
+              etc.), smartphones, tablets, game consoles, and more!
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-button">Do I need a Plex account?</button>
+          <div class="accordion-content">
+            <p>
+              You do not need to create an account to use Plex, but you get more
+              when you do. Benefits that come with your free account include
+              access to your very own universal Watchlist, the ability to
+              customize the streaming services that show up in your search
+              results, the ability to pick up where you left off on any device,
+              and more.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-button">
+            How can I personalize my Plex experience?
+          </button>
+          <div class="accordion-content">
+            <p>
+              It’s free and easy. Just create your free Plex account, and you
+              can add movies to your own universal Watchlist, add favorite
+              channels to your live TV lineup, personalize your streaming
+              services, and more.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-button">
+            What is Plex Pass? And can I use it to watch Plex ad-free?
+          </button>
+          <div class="accordion-content">
+            <p>
+              Plex Pass is our premium subscription option designed for our
+              users looking to get the most out of their own personal media via
+              their Plex Media Server. We do not currently offer any option for
+              watching Plex-provided content without ads. A Plex Pass does not
+              remove ads, nor does it provide access to extra content on our
+              free services. Check out an overview on Plex Pass benefits
+              <a
+                style="color: rgb(229, 180, 43); text-decoration: none"
+                href="https://www.plex.tv/plans/"
+                >here</a
+              >.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-button">
+            Can I use Plex to enjoy my own personal media?
+          </button>
+          <div class="accordion-content">
+            <p>
+              Yes! If you are looking for the perfect home for your own media,
+              look no further than the Plex Media Server. You can install the
+              server on a computer or NAS device you already have and then get
+              up and running in minutes. Check out our support articles
+              <a
+                style="color: rgb(229, 180, 43); text-decoration: none"
+                href="https://support.plex.tv/articles/200264746-quick-start-step-by-step-guides/?_gl=1*1eh4yly*_gcl_au*MTM4NjAzODU1Ni4xNzQ3OTI2NjQ1*_ga*MTUzMDQxODY4LjE3NDc5MjY2NDY.*_ga_G6FQWNSENB*czE3NDkxOTQ3NDkkbzQ1JGcxJHQxNzQ5MTk3MjYzJGo2MCRsMCRoMA.."
+              >
+                here</a
+              >.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="background-color: black; width: 100%; height: 78vh">
+      <h1
+        style="
+          position: absolute;
+          color: white;
+          margin-top: 80px;
+          font-family: 'Poppins', sans-serif;
+          margin-left: 44%;
+          font-size: 40px;
+        "
+      >
+        Plex Blog
+      </h1>
+      <table style="margin-top: 12%; margin-left: 12%; position: absolute">
+        <tr>
+          <td style="padding-left: 25px">
+            <a href="https://www.plex.tv/blog/its-go-time-the-new-plex-experience-is-here/" target="_blank" style="text-decoration: none;"><div
+              class="hover-box"
+              style="background-image: url(blog1_350x300.jpg)"
+            >
+              <div class="overlay">
+                <button id="rightarrow">
+                  <img
+                    style="width: 30px; height: 30px"
+                    src="https://img.icons8.com/?size=100&id=105683&format=png&color=FAB005"
+                    alt=""
+                  />
+                </button>
+                <div class="hover-text">
+                  <p
+                    style="
+                      font-weight: 300;
+                      line-height: 2;
+                      color: rgb(255, 255, 255, 0.8);
+                    "
+                  >
+                    March 31,2025
+                  </p>
+                  <h2
+                    style="
+                      font-family: Arial, Helvetica, sans-serif;
+                      width: 250px;
+                      line-height: 1.7;
+                    "
+                  >
+                    It's Go Time:The New Plex Experience Is Here
+                  </h2>
+                </div>
+              </div>
+            </div>
+          </a>
+          </td>
+          <td style="padding-left: 25px">
+            <a href="https://www.plex.tv/blog/important-2025-plex-updates/" target="_blank" style="text-decoration: none;">
+            <div
+              class="hover-box"
+              style="background-image: url(blog2_350x300.jpg)"
+            >
+              <div class="overlay">
+                <button id="rightarrow">
+                  <img
+                    style="width: 30px; height: 30px"
+                    src="https://img.icons8.com/?size=100&id=105683&format=png&color=FAB005"
+                    alt=""
+                  />
+                </button>
+                <div
+                  class="hover-text"
+                  style="
+                    margin-left: 50px;
+                    margin-top: 150px;
+                    transition: transform 0.4s ease;
+                  "
+                >
+                  <p
+                    style="
+                      font-weight: 300;
+                      line-height: 2;
+                      color: rgb(255, 255, 255, 0.8);
+                    "
+                  >
+                    March 19,2025
+                  </p>
+                  <h2
+                    style="
+                      font-family: Arial, Helvetica, sans-serif;
+                      width: 250px;
+                      line-height: 1.7;
+                    "
+                  >
+                    Important 2025 Plex Updates
+                  </h2>
+                </div>
+              </div>
+            </div>
+          </a>
+          </td>
+          <td style="padding-left: 25px">
+            <a href="https://www.plex.tv/blog/new-year-same-mission/" target="_blank" style="text-decoration: none;">
+            <div
+              class="hover-box"
+              style="background-image: url(blog3_350x300.jpg)"
+            >
+              <div class="overlay">
+                <button id="rightarrow">
+                  <img
+                    style="width: 30px; height: 30px"
+                    src="https://img.icons8.com/?size=100&id=105683&format=png&color=FAB005"
+                    alt=""
+                  />
+                </button>
+                <div
+                  class="hover-text"
+                  style="
+                    margin-left: 50px;
+                    margin-top: 150px;
+                    transition: transform 0.4s ease;
+                  "
+                >
+                  <p
+                    style="
+                      font-weight: 300;
+                      line-height: 2;
+                      color: rgb(255, 255, 255, 0.8);
+                    "
+                  >
+                    January 22,2025
+                  </p>
+                  <h2
+                    style="
+                      font-family: Arial, Helvetica, sans-serif;
+                      width: 250px;
+                      line-height: 1.7;
+                    "
+                  >
+                    New Year. Same Mission.
+                  </h2>
+                </div>
+              </div>
+            </div>
+          </a>
+          </td>
+        </tr>
+      </table>
+    </div>
+    <div style="background-color: rgb(46, 46, 48); width: 100%; height: 80vh">
+      <a href="#">
+        <img
+          style="
+            position: absolute;
+            width: 90px;
+            height: 42px;
+            margin-top: 75px;
+            margin-left: 180px;
+          "
+          src="https://static-00.iconduck.com/assets.00/plex-new-transparent-icon-1024x473-wjsamddx.png"
+        />
+      </a>
+      <table class="footer">
+        <tr>
+          <td>
+            <a
+              style="font-weight: 600; color: white"
+              href="https://www.plex.tv/about/"
+              >Company</a
+            >
+          </td>
+          <td>
+            <a
+              style="font-weight: 600; color: white"
+              href="https://www.plex.tv/plex-pass/"
+              >Go Premium</a
+            >
+          </td>
+          <td>
+            <a
+              style="font-weight: 600; color: white"
+              href="https://www.plex.tv/media-server-downloads/"
+              >Downloads</a
+            >
+          </td>
+          <td>
+            <a
+              style="font-weight: 600; color: white"
+              href="https://support.plex.tv/?_gl=1*1jqriar*_gcl_au*MTM4NjAzODU1Ni4xNzQ3OTI2NjQ1*_ga*MTUzMDQxODY4LjE3NDc5MjY2NDY.*_ga_G6FQWNSENB*czE3NDkyMTc3MDUkbzQ4JGcxJHQxNzQ5MjE5NzY0JGo0MyRsMCRoMA.."
+              >Support</a
+            >
+          </td>
+          <td>
+            <a style="font-weight: 600; color: white" href="">Watch Free</a>
+          </td>
+        </tr>
+        <tr style="height: 5px">
+          <td colspan="5"></td>
+        </tr>
+        <tr>
+          <td>
+            <a href="https://www.plex.tv/about/">About</a>
+          </td>
+          <td>
+            <a href="https://www.plex.tv/plans/">Plans</a>
+          </td>
+          <td>
+            <a
+              href="https://www.plex.tv/media-server-downloads/#plex-media-server"
+              >Plex Media Server</a
+            >
+          </td>
+          <td>
+            <a
+              href="https://support.plex.tv/?_gl=1*g0tbab*_gcl_au*MTM4NjAzODU1Ni4xNzQ3OTI2NjQ1*_ga*MTUzMDQxODY4LjE3NDc5MjY2NDY.*_ga_G6FQWNSENB*czE3NDkyMjI5MzIkbzQ5JGcwJHQxNzQ5MjIyOTMyJGo2MCRsMCRoMA.."
+              >Finding Help</a
+            >
+          </td>
+          <td><a href="https://www.plex.tv/discover/">Discover on Plex</a></td>
+        </tr>
+        <tr>
+          <td>
+            <a href="https://www.plex.tv/careers/">Careers</a>
+          </td>
+          <td>
+            <a href="https://www.plex.tv/plexamp/">Plexamp</a>
+          </td>
+          <td>
+            <a href="https://www.plex.tv/media-server-downloads/#plex-app"
+              >Plex</a
+            >
+          </td>
+          <td>
+            <a
+              href="https://support.plex.tv/articles?_gl=1*1taltkw*_gcl_au*MTM4NjAzODU1Ni4xNzQ3OTI2NjQ1*_ga*MTUzMDQxODY4LjE3NDc5MjY2NDY.*_ga_G6FQWNSENB*czE3NDkyMjI5MzIkbzQ5JGcwJHQxNzQ5MjIzMDE1JGo2MCRsMCRoMA.."
+              >Support Library</a
+            >
+          </td>
+          <td>
+            <a href="https://www.plex.tv/live-tv-channels/"
+              >TV Channel Finder</a
+            >
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <a href="https://www.plex.tv/about/culture/">Our Culture</a>
+          </td>
+          <td>
+            <a href="https://www.plex.tv/plex-labs/">Plex Labs</a>
+          </td>
+          <td>
+            <a href="https://www.plex.tv/media-server-downloads/#plex-plexamp"
+              >Plexamp</a
+            >
+          </td>
+          <td>
+            <a
+              href="https://forums.plex.tv/?_gl=1*7on7vk*_gcl_au*MTM4NjAzODU1Ni4xNzQ3OTI2NjQ1*_ga*MTUzMDQxODY4LjE3NDc5MjY2NDY.*_ga_G6FQWNSENB*czE3NDkyMjI5MzIkbzQ5JGcwJHQxNzQ5MjIzMTI0JGo2MCRsMCRoMA.."
+              >Community Forums</a
+            >
+          </td>
+          <td>
+            <a href="https://www.plex.tv/what-to-watch/">What to Watch</a>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <a href="https://www.plex.tv/about/giving/">Giving</a>
+          </td>
+          <td>
+            <a href="https://www.plex.tv/plex-pass/perks/">Get Perks</a>
+          </td>
+          <td>
+            <a
+              href="https://www.plex.tv/media-server-downloads/#plex-plexphotos"
+              >Plex Photos</a
+            >
+          </td>
+          <td>
+            <a href="https://www.plex.tv/about/community-guidelines/"
+              >Community Guidelines</a
+            >
+          </td>
+          <td>
+            <a href="https://www.plex.tv/what-to-watch/netflix/"
+              >What To Watch on Netflix</a
+            >
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <a href="https://www.plex.tv/about/partners/">Partners</a>
+          </td>
+          <td></td>
+          <td>
+            <a href="https://www.plex.tv/media-server-downloads/#plex-plexdash"
+              >Plex Dash</a
+            >
+          </td>
+          <td>
+            <a href="https://www.plex.tv/contact/?option=plex-pass-billing"
+              >Billing Questions</a
+            >
+          </td>
+          <td>
+            <a href="https://www.plex.tv/what-to-watch/hulu/"
+              >What To Watch on Hulu</a
+            >
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <a href="https://www.plex.tv/press/">News</a>
+          </td>
+          <td></td>
+          <td>
+            <a href="https://www.plex.tv/apps-devices/">Where to Watch</a>
+          </td>
+          <td>
+            <a
+              href="https://status.plex.tv/?_gl=1*1kas6vo*_gcl_au*MTM4NjAzODU1Ni4xNzQ3OTI2NjQ1*_ga*MTUzMDQxODY4LjE3NDc5MjY2NDY.*_ga_G6FQWNSENB*czE3NDkyMjI5MzIkbzQ5JGcxJHQxNzQ5MjIzMzgxJGo2MCRsMCRoMA.."
+              >Status</a
+            >
+          </td>
+          <td><a href="https://www.plex.tv/a24-movies/">A24 Movies</a></td>
+        </tr>
+        <tr>
+          <td>
+            <a href="https://plex-gear.myshopify.com/">Plex Gear</a>
+          </td>
+          <td></td>
+          <td></td>
+          <td>
+            <a
+              href="https://support.plex.tv/articles/reporting-security-issues/?_gl=1*4if5xn*_gcl_au*MTM4NjAzODU1Ni4xNzQ3OTI2NjQ1*_ga*MTUzMDQxODY4LjE3NDc5MjY2NDY.*_ga_G6FQWNSENB*czE3NDkyMjU2OTMkbzUwJGcxJHQxNzQ5MjI1ODA3JGozMCRsMCRoMA.."
+              >Bug Bounty</a
+            >
+          </td>
+          <td>
+            <a href="https://www.plex.tv/valentines-day-movies/"
+              >Valentine's Day Movies</a
+            >
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <a href="https://www.plex.tv/blog/">The Plex Blog</a>
+          </td>
+          <td></td>
+          <td></td>
+          <td>
+            <a
+              href="https://cordcutter.plex.tv/?_gl=1*gsnu2z*_gcl_au*MTM4NjAzODU1Ni4xNzQ3OTI2NjQ1*_ga*MTUzMDQxODY4LjE3NDc5MjY2NDY.*_ga_G6FQWNSENB*czE3NDkyMjU2OTMkbzUwJGcxJHQxNzQ5MjI1ODEzJGoyNCRsMCRoMA.."
+              >CordCutter</a
+            >
+          </td>
+          <td>
+            <a href="https://www.plex.tv/best-christmas-movies/"
+              >Christmas Movies</a
+            >
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <a href="https://www.plex.tv/advertising/">Advertise with Us</a>
+          </td>
+          <td></td>
+          <td></td>
+          <td><a href="https://www.plex.tv/contact/">Get in Touch</a></td>
+        </tr>
+      </table>
+      <hr
+        style="
+          margin-top: 31%;
+          position: absolute;
+          width: 99.9%;
+          background-color: rgb(95, 95, 95, 0.4);
+          border: none;
+          height: 1px;
+        "
+      />
+      <table class="footer2">
+        <tr>
+          <td style="color: rgb(85, 85, 85)">Copyright © 2025 Plex</td>
+          <td>
+            <a href="https://www.plex.tv/about/privacy-legal/"
+              >Privacy & Legal</a
+            >
+          </td>
+          <td>
+            <a href="https://www.plex.tv/accessibility-statement/"
+              >Accessibility</a
+            >
+          </td>
+          <td>
+            <a href="https://www.plex.tv/#plex-cookies-use">Manage Cookies</a>
+          </td>
+          <td style="color: rgb(85, 85, 85); padding-left: 13px">
+            Language: <a href="">English (US)</a>
+          </td>
+        </tr>
+      </table>
+      <table class="footer3">
+        <tr>
+          <td>
+            <a
+              class="instagram"
+              target="_blank"
+              href="https://www.instagram.com/plex.tv/"
+              ><img
+                src="https://img.icons8.com/?size=100&id=32292&format=png&color=737373"
+                alt=""
+            /></a>
+          </td>
+          <td>
+            <a
+              class="tiktok"
+              target="_blank"
+              href="https://www.tiktok.com/@plex.tv"
+              ><img
+                src="https://img.icons8.com/?size=100&id=123922&format=png&color=737373"
+                alt=""
+            /></a>
+          </td>
+          <td>
+            <a class="twitter" target="_blank" href="https://x.com/plex"
+              ><img
+                src="https://img.icons8.com/?size=100&id=fJp7hepMryiw&format=png&color=737373"
+                alt=""
+            /></a>
+          </td>
+          <td>
+            <a
+              class="bluesky"
+              target="_blank"
+              href="https://bsky.app/profile/plex.tv"
+              ><img
+                src="https://img.icons8.com/?size=100&id=9229&format=png&color=737373"
+                alt=""
+            /></a>
+          </td>
+          <td>
+            <a
+              class="facebook"
+              target="_blank"
+              href="https://www.facebook.com/plexapp"
+              ><img
+                src="https://img.icons8.com/?size=100&id=98972&format=png&color=737373"
+                alt=""
+            /></a>
+          </td>
+          <td>
+            <a
+              class="linkedin"
+              target="_blank"
+              href="https://www.linkedin.com/company/plex-inc"
+              ><img
+                src="https://img.icons8.com/?size=100&id=98960&format=png&color=737373"
+                alt=""
+            /></a>
+          </td>
+          <td>
+            <a
+              class="youtube"
+              target="_blank"
+              href="https://www.youtube.com/user/plextvapp"
+              ><img
+                src="https://img.icons8.com/?size=100&id=85162&format=png&color=737373"
+                alt=""
+            /></a>
+          </td>
+        </tr>
+      </table>
+    </div>
+
+    <script src="Plex.js"></script>
+  </body>
+</html>
